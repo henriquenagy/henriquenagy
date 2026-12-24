@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./Henrique%20Nagy%20full%20stack%20web%20developer.png" alt="Header" width="100%">
+  <img src="./henrique%20nagy%20github.jpg" alt="Header" width="100%">
 </p>
 
 <p align="center">
